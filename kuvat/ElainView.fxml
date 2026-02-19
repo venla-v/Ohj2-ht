@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gluonhq.charm.glisten.control.Icon?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fxElain.ElainController">
+   <center>
+      <TabPane prefHeight="421.0" prefWidth="545.0" tabClosingPolicy="UNAVAILABLE" BorderPane.alignment="CENTER">
+        <tabs>
+          <Tab text="PUPSI">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="380.0" prefWidth="545.0">
+                     <children>
+                        <ImageView fitHeight="92.0" fitWidth="92.0" layoutX="21.0" layoutY="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@kamera.jpeg" />
+                           </image>
+                        </ImageView>
+                        <ScrollPane layoutX="133.0" layoutY="111.0" prefHeight="71.0" prefWidth="214.0">
+                          <content>
+                            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="82.0" prefWidth="199.0" />
+                          </content>
+                        </ScrollPane>
+                        <ScrollPane layoutX="133.0" layoutY="209.0" prefHeight="71.0" prefWidth="214.0">
+                           <content>
+                              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="80.0" prefWidth="199.0" />
+                           </content>
+                        </ScrollPane>
+                        <Label layoutX="133.0" layoutY="24.0" prefHeight="19.0" prefWidth="56.0" text="PUPSI">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="273.0" layoutY="24.0" prefHeight="19.0" prefWidth="86.0" text="12.10.2021">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <Separator layoutX="133.0" layoutY="49.0" prefHeight="3.0" prefWidth="212.0" />
+                        <Label layoutX="135.0" layoutY="51.0" prefHeight="19.0" prefWidth="208.0" text="PUPU, KÄÄPIOLUPPAKORVA" />
+                        <Label layoutX="135.0" layoutY="87.0" prefHeight="18.0" prefWidth="129.0" text="TERVEYSTIEDOT" />
+                        <Label layoutX="135.0" layoutY="187.0" prefHeight="0.0" prefWidth="129.0" text="HARRASTUKSET" />
+                        <TextArea layoutX="127.0" layoutY="306.0" prefHeight="48.0" prefWidth="215.0" promptText="Kirjoita tähän..." />
+                        <Label layoutX="135.0" layoutY="289.0" prefHeight="0.0" prefWidth="129.0" text="MUUTA" />
+                        <Icon content="ADD" layoutX="323.0" layoutY="83.0" />
+                        <Icon content="ADD" layoutX="324.0" layoutY="183.0" />
+                        <Icon content="PHOTO" layoutX="22.0" layoutY="140.0" prefHeight="27.0" prefWidth="27.0" />
+                        <Icon content="PHOTO" layoutX="56.0" layoutY="140.0" prefHeight="27.0" prefWidth="27.0" />
+                        <Icon content="PHOTO" layoutX="87.0" layoutY="140.0" prefHeight="27.0" prefWidth="27.0" />
+                        <Icon content="PHOTO" layoutX="22.0" layoutY="168.0" prefHeight="27.0" prefWidth="27.0" />
+                        <Icon content="PHOTO" layoutX="55.0" layoutY="168.0" prefHeight="27.0" prefWidth="27.0" />
+                        <Icon content="PHOTO" layoutX="87.0" layoutY="168.0" prefHeight="27.0" prefWidth="27.0" />
+                        <Icon content="PHOTO" layoutX="22.0" layoutY="196.0" prefHeight="27.0" prefWidth="27.0" />
+                        <Icon content="PHOTO" layoutX="55.0" layoutY="196.0" prefHeight="27.0" prefWidth="27.0" />
+                        <Icon content="ADD" layoutX="87.0" layoutY="196.0" prefHeight="27.0" prefWidth="27.0" />
+                        <Label layoutX="23.0" layoutY="125.0" prefHeight="18.0" prefWidth="129.0" text="KUVAGALLERIA">
+                           <font>
+                              <Font size="12.0" />
+                           </font>
+                        </Label>
+                        <SplitPane dividerPositions="0.13324175824175824" layoutX="385.0" layoutY="-2.0" orientation="VERTICAL" prefHeight="366.0" prefWidth="160.0">
+                          <items>
+                            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="100.0" prefWidth="160.0" />
+                            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="100.0" prefWidth="160.0" />
+                          </items>
+                        </SplitPane>
+                     </children></AnchorPane>
+            </content>
+          </Tab>
+          <Tab text="MUSTI">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+            </content>
+          </Tab>
+            <Tab text="+">
+              <content>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+              </content>
+            </Tab>
+        </tabs>
+      </TabPane>
+   </center>
+</BorderPane>
